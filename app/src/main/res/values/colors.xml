@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Paleta da seção 3.3 do planejamento. Nenhuma tela define cor "na mão". -->
+<resources>
+    <color name="primaria">#005C6A</color>
+    <color name="primaria_clara">#D3EBEE</color> <!-- item ativo da barra inferior -->
+    <color name="texto">#333333</color>
+    <color name="texto_secundario">#6B6B6B</color>
+    <color name="fundo">#FFFFFF</color>
+    <color name="cartao">#F5F7F7</color>
+    <color name="divisor">#EDEDED</color>
+    <color name="realizada">#2E7D32</color>
+    <color name="pendente">#6B6B6B</color> <!-- cinza com contraste suficiente sobre o cartão (RNF5) -->
+    <color name="erro">#C62828</color>
+</resources>

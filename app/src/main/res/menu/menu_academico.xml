@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Os ids são os mesmos dos destinos em nav_academico.xml: é assim que a barra sabe para onde ir. -->
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/inicio" android:icon="@drawable/ic_inicio" android:title="@string/aba_inicio" />
+    <item android:id="@+id/agenda" android:icon="@drawable/ic_agenda" android:title="@string/titulo_agenda" />
+    <item android:id="@+id/turmas" android:icon="@drawable/ic_turmas" android:title="@string/titulo_turmas" />
+</menu>

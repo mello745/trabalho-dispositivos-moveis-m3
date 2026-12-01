@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_academico"
+    app:startDestination="@id/inicio">
+
+    <fragment
+        android:id="@+id/inicio"
+        android:name="br.univali.musicanasescolas.ui.inicio.InicioFragment"
+        android:label="@string/titulo_inicio" />
+
+    <fragment
+        android:id="@+id/agenda"
+        android:name="br.univali.musicanasescolas.ui.agenda.AgendaFragment"
+        android:label="@string/titulo_agenda" />
+
+    <fragment
+        android:id="@+id/turmas"
+        android:name="br.univali.musicanasescolas.ui.turmas.TurmasFragment"
+        android:label="@string/titulo_turmas" />
+
+    <!-- F6 Histórico da turma. O título da barra vem do argumento "titulo". -->
+    <fragment
+        android:id="@+id/historico"
+        android:name="br.univali.musicanasescolas.ui.turmas.HistoricoFragment"
+        android:label="{titulo}">
+        <argument android:name="turmaId" app:argType="integer" />
+        <argument android:name="titulo" app:argType="string" />
+    </fragment>
+
+    <!-- Chamada e diário (F4, F5) -->
+    <fragment
+        android:id="@+id/aula"
+        android:name="br.univali.musicanasescolas.ui.aula.AulaFragment"
+        android:label="@string/titulo_aula">
+        <argument android:name="turmaId" app:argType="integer" />
+        <argument android:name="data" app:argType="string" />
+    </fragment>
+</navigation>

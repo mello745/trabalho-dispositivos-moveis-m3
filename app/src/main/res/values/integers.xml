@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer name="colunas_lista">1</integer>
+    <!-- Chamada na tela Aula em duas colunas (layout-w600dp): só com espaço para nomes compridos. -->
+    <integer name="colunas_chamada">1</integer>
+</resources>

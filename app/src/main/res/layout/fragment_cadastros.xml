@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <!-- 1 coluna no celular em pé, 2 em telas largas (mesma regra das listas). -->
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="@integer/colunas_lista"
+        android:padding="@dimen/espaco_s"
+        android:useDefaultMargins="false">
+
+        <include
+            android:id="@+id/escolas"
+            layout="@layout/item_cartao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/espaco_s" />
+
+        <include
+            android:id="@+id/turmas"
+            layout="@layout/item_cartao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/espaco_s" />
+
+        <include
+            android:id="@+id/academicos"
+            layout="@layout/item_cartao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/espaco_s" />
+
+        <include
+            android:id="@+id/instrumentos"
+            layout="@layout/item_cartao"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_columnWeight="1"
+            android:layout_gravity="fill"
+            android:layout_margin="@dimen/espaco_s" />
+    </GridLayout>
+</androidx.core.widget.NestedScrollView>

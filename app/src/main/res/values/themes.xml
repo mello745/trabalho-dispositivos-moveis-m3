@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MusicaNasEscolas" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primaria</item>
+        <item name="colorOnPrimary">@color/fundo</item>
+        <item name="colorError">@color/erro</item>
+        <item name="android:colorBackground">@color/fundo</item>
+        <item name="colorSurface">@color/fundo</item>
+        <!-- Sem estas cores o Material 3 usa o lilás padrão na barra inferior e nos diálogos. -->
+        <item name="colorSecondary">@color/primaria</item>
+        <item name="colorSecondaryContainer">@color/primaria_clara</item>
+        <item name="colorOnSecondaryContainer">@color/primaria</item>
+        <item name="colorPrimaryContainer">@color/primaria_clara</item>
+        <item name="colorOnPrimaryContainer">@color/primaria</item>
+        <item name="colorSurfaceContainerLowest">@color/fundo</item>
+        <item name="colorSurfaceContainerLow">@color/cartao</item>
+        <item name="colorSurfaceContainer">@color/cartao</item>
+        <item name="colorSurfaceContainerHigh">@color/fundo</item>
+        <item name="colorSurfaceContainerHighest">@color/cartao</item>
+        <item name="colorOnSurface">@color/texto</item>
+        <item name="colorOnSurfaceVariant">@color/texto_secundario</item>
+        <item name="colorOutlineVariant">@color/divisor</item>
+        <item name="android:textColorPrimary">@color/texto</item>
+        <item name="android:textColorSecondary">@color/texto_secundario</item>
+    </style>
+
+    <!-- shortcut: título usa a fonte do sistema; trocar por Montserrat (res/font) na etapa 1 do desenvolvimento -->
+    <style name="TextoTitulo">
+        <item name="android:textSize">@dimen/texto_titulo</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textColor">@color/texto</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Campos de formulário -->
+    <style name="Campo" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/espaco_m</item>
+    </style>
+
+    <style name="Campo.Lista" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginTop">@dimen/espaco_m</item>
+    </style>
+
+    <style name="CampoEntrada">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/texto_corpo</item>
+    </style>
+</resources>

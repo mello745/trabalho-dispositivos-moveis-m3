@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_coordenador"
+    app:startDestination="@id/painel">
+
+    <fragment
+        android:id="@+id/painel"
+        android:name="br.univali.musicanasescolas.ui.painel.PainelFragment"
+        android:label="@string/titulo_painel" />
+
+    <fragment
+        android:id="@+id/cadastros"
+        android:name="br.univali.musicanasescolas.ui.cadastros.CadastrosFragment"
+        android:label="@string/titulo_cadastros" />
+
+    <fragment
+        android:id="@+id/relatorio"
+        android:name="br.univali.musicanasescolas.ui.relatorio.RelatorioFragment"
+        android:label="@string/titulo_relatorio" />
+
+    <!-- F7 Cadastros -->
+    <fragment
+        android:id="@+id/listaCadastro"
+        android:name="br.univali.musicanasescolas.ui.cadastros.ListaCadastroFragment"
+        android:label="{titulo}">
+        <argument android:name="tipo" app:argType="string" />
+        <argument android:name="titulo" app:argType="string" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/escolaForm"
+        android:name="br.univali.musicanasescolas.ui.cadastros.EscolaFormFragment"
+        android:label="@string/titulo_escola">
+        <argument android:name="id" app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/academicoForm"
+        android:name="br.univali.musicanasescolas.ui.cadastros.AcademicoFormFragment"
+        android:label="@string/titulo_academico">
+        <argument android:name="id" app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/turmaForm"
+        android:name="br.univali.musicanasescolas.ui.cadastros.TurmaFormFragment"
+        android:label="@string/titulo_turma">
+        <argument android:name="id" app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/instrumentoForm"
+        android:name="br.univali.musicanasescolas.ui.cadastros.InstrumentoFormFragment"
+        android:label="@string/titulo_instrumento">
+        <argument android:name="id" app:argType="integer" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/alunosTurma"
+        android:name="br.univali.musicanasescolas.ui.cadastros.AlunosFragment"
+        android:label="{titulo}">
+        <argument android:name="turmaId" app:argType="integer" />
+        <argument android:name="titulo" app:argType="string" />
+    </fragment>
+</navigation>

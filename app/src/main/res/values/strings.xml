@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Música nas Escolas</string>
+
+    <!-- F1 Seleção de perfil -->
+    <string name="entrar_academico">Entrar como Acadêmico</string>
+    <string name="entrar_coordenador">Entrar como Coordenador</string>
+    <string name="escolher_academico">Quem é você?</string>
+    <string name="cancelar">Cancelar</string>
+    <string name="trocar_perfil">Trocar perfil</string>
+
+    <!-- Abas -->
+    <string name="titulo_inicio">Aulas de hoje</string>
+    <string name="aba_inicio">Início</string>
+    <string name="titulo_agenda">Agenda</string>
+    <string name="titulo_turmas">Turmas</string>
+    <string name="titulo_painel">Painel</string>
+    <string name="titulo_cadastros">Cadastros</string>
+    <string name="titulo_relatorio">Relatório</string>
+
+    <!-- F2 Início e F3 Agenda -->
+    <string name="nenhuma_aula_hoje">Nenhuma aula hoje</string>
+    <string name="nenhuma_aula_semana">Nenhuma aula nesta semana</string>
+    <string name="dia_hoje">%1$s · Hoje</string>
+    <string name="horario">%1$s – %2$s</string>
+    <string name="turma_titulo">%1$s · %2$s</string>
+    <string name="status_pendente">Pendente</string>
+    <string name="status_realizada">Realizada</string>
+    <string name="status_nao_realizada">Não realizada</string>
+    <string name="fazer_chamada">Fazer chamada</string>
+    <string name="ver_aula">Ver aula</string>
+    <string name="titulo_aula">Aula</string>
+
+    <!-- F4 Chamada e F5 Diário -->
+    <string name="aula_subtitulo">%1$s · %2$s · %3$s – %4$s</string>
+    <string name="chamada">Chamada</string>
+    <string name="chamada_dica">Todos começam presentes. Desmarque quem faltou.</string>
+    <string name="contador_presentes">%1$d de %2$d presentes</string>
+    <string name="campo_conteudo">O que foi trabalhado</string>
+    <string name="campo_observacoes">Observações (opcional)</string>
+    <string name="campo_motivo">Motivo (feriado, escola fechada…)</string>
+    <string name="salvar">Salvar aula</string>
+    <string name="aula_salva">Aula salva</string>
+    <string name="erro_conteudo">Conte o que foi trabalhado na aula</string>
+    <string name="erro_motivo">Informe o motivo</string>
+    <string name="erro_turma_sem_alunos">Turma sem alunos cadastrados. Peça ao coordenador para cadastrar, ou marque a aula como não realizada.</string>
+    <string name="bloqueio_data_futura">Esta aula ainda não aconteceu. A chamada só pode ser feita no dia da aula ou depois.</string>
+    <string name="bloqueio_outra_turma">Esta turma não é sua. Você pode ver, mas não editar.</string>
+    <string name="bloqueio_prazo">Passaram mais de 7 dias desta aula. Só o coordenador pode editar.</string>
+
+    <!-- F6 Turmas e histórico -->
+    <string name="nenhuma_turma">Você ainda não tem turmas</string>
+    <string name="turma_detalhes">%1$s · %2$s – %3$s · %4$s</string>
+    <plurals name="alunos">
+        <item quantity="one">%d aluno</item>
+        <item quantity="other">%d alunos</item>
+    </plurals>
+    <string name="historico_vazio">Nenhuma aula registrada ainda</string>
+    <string name="historico_motivo">Motivo: %1$s</string>
+
+    <!-- F7 Cadastros -->
+    <string name="cadastro_escolas">Escolas</string>
+    <string name="cadastro_escolas_dica">Nome, rede, endereço e contato</string>
+    <string name="cadastro_turmas">Turmas e alunos</string>
+    <string name="cadastro_turmas_dica">Escola, modalidade, horário, acadêmico e alunos</string>
+    <string name="cadastro_academicos">Acadêmicos</string>
+    <string name="cadastro_academicos_dica">Nome, e-mail e período no curso</string>
+    <string name="cadastro_contagem">%1$d ativos de %2$d</string>
+    <string name="cadastro_vazio">Nada cadastrado ainda</string>
+    <string name="academico_detalhes">%1$s · %2$dº período</string>
+    <string name="novo">Novo</string>
+    <string name="inativo">Inativo</string>
+    <string name="ativo">Ativo (desligue para desativar sem apagar o histórico)</string>
+    <string name="salvar_cadastro">Salvar</string>
+    <string name="salvo">Salvo</string>
+    <string name="titulo_escola">Escola</string>
+    <string name="titulo_turma">Turma</string>
+    <string name="titulo_academico">Acadêmico</string>
+    <string name="campo_nome">Nome</string>
+    <string name="campo_rede">Rede</string>
+    <string name="campo_endereco">Endereço</string>
+    <string name="campo_contato">Contato (telefone)</string>
+    <string name="campo_email">E-mail</string>
+    <string name="campo_periodo">Período no curso</string>
+    <string name="campo_escola">Escola</string>
+    <string name="campo_modalidade">Modalidade</string>
+    <string name="campo_etapa">Etapa</string>
+    <string name="campo_dia">Dia da semana</string>
+    <string name="campo_inicio">Início</string>
+    <string name="campo_fim">Fim</string>
+    <string name="campo_academico">Acadêmico responsável</string>
+    <string name="campo_novo_aluno">Nome do aluno</string>
+    <string name="adicionar">Adicionar</string>
+    <string name="alunos_da_turma">Alunos da turma (%1$d)</string>
+    <string name="alunos_ativos">%1$d ativos de %2$d. Desligue para desativar: o aluno sai da chamada, mas fica no histórico.</string>
+    <string name="sem_alunos">Nenhum aluno nesta turma</string>
+    <string name="erro_obrigatorio">Campo obrigatório</string>
+    <string name="erro_selecione">Escolha uma opção</string>
+    <string name="erro_email">E-mail inválido</string>
+    <string name="erro_periodo">Informe um período de 1 a 10</string>
+    <string name="erro_horario">Escolha o horário</string>
+    <string name="erro_horario_ordem">O fim precisa ser depois do início</string>
+
+    <!-- F8 Relatório -->
+    <string name="campo_periodo_relatorio">Período</string>
+    <string name="periodo_valor">%1$s a %2$s</string>
+    <string name="todas_escolas">Todas as escolas</string>
+    <string name="relatorio_aulas">Aulas e público atendido</string>
+    <string name="relatorio_horas">Horas por acadêmico</string>
+    <string name="relatorio_horas_dica">Soma da duração das aulas realizadas</string>
+    <string name="relatorio_frequencia">Frequência média por turma</string>
+    <string name="relatorio_frequencia_dica">Presentes ÷ chamados nas aulas realizadas</string>
+    <string name="relatorio_instrumentos">Instrumentos nas turmas de Instrumento</string>
+    <string name="relatorio_instrumentos_dica">Hoje: alunos ativos × instrumentos em bom estado da escola</string>
+    <string name="relatorio_vazio">Nenhuma aula registrada no período</string>
+    <string name="relatorio_vazio_dica">Escolha outro período ou outra escola.</string>
+    <string name="relatorio_assunto">Relatório – Música nas Escolas</string>
+    <string name="compartilhar">Compartilhar resumo</string>
+
+    <!-- Painel do coordenador -->
+    <string name="painel_semana">Esta semana</string>
+    <string name="painel_atrasados">Instrumentos com devolução atrasada</string>
+    <string name="painel_atrasados_dica">Toque para abrir os instrumentos</string>
+    <string name="painel_faltosos">Alunos com 3 faltas seguidas</string>
+    <string name="painel_faltosos_dica">Nas 3 últimas aulas realizadas da turma. Vale avisar a escola.</string>
+    <string name="painel_nenhum">Nenhum no momento.</string>
+
+    <!-- F9 Instrumentos -->
+    <string name="cadastro_instrumentos">Instrumentos</string>
+    <string name="cadastro_instrumentos_dica">Acervo, estado e com quem está</string>
+    <string name="titulo_instrumento">Instrumento</string>
+    <string name="campo_tipo">Tipo (ex.: Flauta doce, Violão)</string>
+    <string name="campo_patrimonio">Nº de patrimônio</string>
+    <string name="campo_local">Onde fica</string>
+    <string name="campo_estado">Estado</string>
+    <string name="campo_responsavel">Com quem está</string>
+    <string name="campo_saida">Data de saída</string>
+    <string name="campo_devolucao">Devolução prevista</string>
+    <string name="sede">Sede do projeto</string>
+    <string name="ninguem">Ninguém (está no local)</string>
+    <string name="com_ate">Com %1$s até %2$s</string>
+    <string name="com_atrasado">Com %1$s, ATRASADO desde %2$s</string>
+    <string name="erro_patrimonio_repetido">Já existe um instrumento com este número</string>
+    <string name="erro_data">Escolha a data</string>
+    <string name="erro_data_futura">A saída não pode ser no futuro</string>
+    <string name="erro_devolucao">A devolução não pode ser antes da saída</string>
+</resources>

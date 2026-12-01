@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Formulário: campos rolam; o botão Salvar fica fixo embaixo (uma ação principal por tela). -->
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintBottom_toTopOf="@id/salvar"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintWidth_max="@dimen/largura_max_formulario">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="@dimen/espaco_m"
+            android:paddingBottom="@dimen/espaco_m">
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoEscola"
+                style="@style/Campo.Lista"
+                android:hint="@string/campo_escola">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/escola"
+                    style="@style/CampoEntrada"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoModalidade"
+                style="@style/Campo.Lista"
+                android:hint="@string/campo_modalidade">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/modalidade"
+                    style="@style/CampoEntrada"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoEtapa"
+                style="@style/Campo.Lista"
+                android:hint="@string/campo_etapa">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/etapa"
+                    style="@style/CampoEntrada"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoDia"
+                style="@style/Campo.Lista"
+                android:hint="@string/campo_dia">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/dia"
+                    style="@style/CampoEntrada"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/campoInicio"
+                    style="@style/Campo"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:hint="@string/campo_inicio">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/inicio"
+                        style="@style/CampoEntrada"
+                        android:focusable="false"
+                        android:inputType="none" />
+                </com.google.android.material.textfield.TextInputLayout>
+
+                <Space
+                    android:layout_width="@dimen/espaco_m"
+                    android:layout_height="1dp" />
+
+                <com.google.android.material.textfield.TextInputLayout
+                    android:id="@+id/campoFim"
+                    style="@style/Campo"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:hint="@string/campo_fim">
+
+                    <com.google.android.material.textfield.TextInputEditText
+                        android:id="@+id/fim"
+                        style="@style/CampoEntrada"
+                        android:focusable="false"
+                        android:inputType="none" />
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:id="@+id/campoAcademico"
+                style="@style/Campo.Lista"
+                android:hint="@string/campo_academico">
+
+                <com.google.android.material.textfield.MaterialAutoCompleteTextView
+                    android:id="@+id/academico"
+                    style="@style/CampoEntrada"
+                    android:inputType="none" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.materialswitch.MaterialSwitch
+                android:id="@+id/ativo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espaco_m"
+                android:checked="true"
+                android:minHeight="@dimen/toque_min"
+                android:text="@string/ativo"
+                android:textSize="@dimen/texto_corpo" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/alunos"
+                style="@style/Widget.Material3.Button.OutlinedButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="@dimen/espaco_m"
+                android:minHeight="@dimen/toque_min" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/salvar"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_margin="@dimen/espaco_m"
+        android:minHeight="@dimen/toque_min"
+        android:text="@string/salvar_cadastro"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintWidth_max="@dimen/largura_max_formulario" />
+</androidx.constraintlayout.widget.ConstraintLayout>

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 720dp ou mais (celular comum deitado, tablet): a chamada cabe em 2 colunas sem quebrar os nomes. -->
+<resources>
+    <integer name="colunas_chamada">2</integer>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.checkbox.MaterialCheckBox xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/presenca"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="@dimen/toque_min"
+    android:paddingStart="@dimen/espaco_s"
+    android:textColor="@color/texto"
+    android:textSize="@dimen/texto_corpo" />

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Grade de 8 dp -->
+    <dimen name="espaco_s">8dp</dimen>
+    <dimen name="espaco_m">16dp</dimen>
+    <dimen name="espaco_l">24dp</dimen>
+    <dimen name="espaco_xl">32dp</dimen>
+    <dimen name="toque_min">48dp</dimen>
+    <!-- Limita a largura do conteúdo em tablets (regra 3.5) -->
+    <dimen name="largura_max_conteudo">480dp</dimen>
+    <dimen name="largura_max_formulario">640dp</dimen>
+    <!-- Espaço no fim das listas para o botão "Novo" não cobrir o último item -->
+    <dimen name="espaco_fab">88dp</dimen>
+    <!-- Telas em duas colunas (Aula e Relatório em tela larga): largura da coluna da esquerda -->
+    <dimen name="largura_painel_lateral">340dp</dimen>
+
+    <dimen name="texto_titulo">22sp</dimen>
+    <dimen name="texto_corpo">16sp</dimen>
+    <dimen name="texto_legenda">14sp</dimen>
+</resources>

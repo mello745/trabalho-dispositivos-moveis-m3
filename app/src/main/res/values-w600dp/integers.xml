@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Telas com 600dp ou mais de largura (tablet e celular deitado): cartões em 2 colunas (regra 3.5). -->
+<resources>
+    <integer name="colunas_lista">2</integer>
+</resources>
